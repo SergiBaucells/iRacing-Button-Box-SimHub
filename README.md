@@ -7,7 +7,7 @@
 
 **Free touchscreen button box for iRacing · v2.0.1**
 
-[![Download v2.0.1](https://img.shields.io/badge/Download-v2.0.1-238636)](https://github.com/SergiBaucells/iRacing-Button-Box-SimHub/releases/latest) · [English](#english) · [Español](#español) · [Changelog](CHANGELOG.md)
+[English](#english) · [Español](#español) · [Changelog](CHANGELOG.md)
 
 [**Download ZIP / Descargar ZIP**](https://github.com/SergiBaucells/iRacing-Button-Box-SimHub/releases/download/v2.0.1/Botonera_iRacing_v2.0.1_Comunidad.zip)
 
