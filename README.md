@@ -1,5 +1,9 @@
-# iRacing Button Box for SimHub
+# 🏁 iRacing Button Box for SimHub
 
+![GitHub release](https://img.shields.io/github/v/release/SergiBaucells/iRacing-Button-Box-SimHub)
+![GitHub downloads](https://img.shields.io/github/downloads/SergiBaucells/iRacing-Button-Box-SimHub/total)
+![GitHub stars](https://img.shields.io/github/stars/SergiBaucells/iRacing-Button-Box-SimHub)
+![Free](https://img.shields.io/badge/Price-Free-brightgreen)
 **Free touchscreen button box for iRacing · v2.0.1**
 
 [![Download v2.0.1](https://img.shields.io/badge/Download-v2.0.1-238636)](https://github.com/SergiBaucells/iRacing-Button-Box-SimHub/releases/latest) · [English](#english) · [Español](#español) · [Changelog](CHANGELOG.md)
